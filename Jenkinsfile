@@ -15,7 +15,7 @@ pipeline {
             steps {
                 // Analyze the code quality using SonarQube scanner
                 withSonarQubeEnv("Sonar") {
-                    sh "$SONAR_HOME/bin/sonar-scanner -Dsonar.projectName=devsecops_ci_cd -Dsonar.projectKey=DevSecOps"
+                    sh "${SONAR_HOME}/bin/sonar-scanner -Dsonar.projectName=devsecops_ci_cd -Dsonar.projectKey=DevSecOps"
                 }
             }
         }
